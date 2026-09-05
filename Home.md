@@ -28,8 +28,6 @@ To change Difficulty go to the Gameplay>[DM] Difficulty Mode. Dragoon Modifier c
 # Hard Mode Overview
 Hard Mode contains brand new equips and character enhancements for each of the characters. A new icon will appear in the Combat Battle Bar that allows characters to use brand new abilities. For a more in-depth overview of the enhancements check the readme.
 
-Lavitz/Shana if they are missing from the party will be added back when you go to a new map. If Lavitz and Albert or Shana and Miranda are in the party at the same time, the second of these two characters will have their stats altered. 
-
 Dragoon Modifier Enhancement Icon <img width="48" height="48" alt="enhancement" src="https://github.com/user-attachments/assets/7019ef41-ca8d-4835-bb74-8655645a8d19" />
 
 <img width="601" height="119" alt="image" src="https://github.com/user-attachments/assets/058698ad-a878-421f-82a2-265c5173b3a9" />
@@ -43,7 +41,7 @@ Enhancements will show a bar at the top (activation state) or the bottom (how mu
 Dart gains Burn Stacks every time he performs a Dragoon Attack or Dragoon Magic Attack. Each Burn stack raises the damage of Dart's Burn Stack Attack by the amount present. To activate a Burn Stack Attack use the Enhancement Action at the end of the Battle Bar. While gaining Burn Stacks Dart will recover MP. Dart can carry a maximum of 15 at a time. When at max burn stacks, Dart's Flameshot will do the same damage as Final Burst and Explosion will do the same damage as Red-Eyed Dragon. Dart heals all MP temporarily for the next attack when a Burn Stack is activated at maximum stacks. After a Burn Stack attack Dart will reduce all damage by 15%, except Fire which will be nullified, and Water which will be increased by 15% until the start of his next Turn.
 
 ## Lavitz - Wind Marks
-Lavitz and Albert can apply Wind Marks to enemies using Dragoon Magic attacks. When allies hit an enemy with a Wind Mark it's current amount of Turn Value will be reduced by a fixed amount. You can see how many Wind Marks an enemy has when the target arrow is selecting a single target on the monster and you can see on Lavitz/Albert's character portrait how many are left. Lavitz and Albert can activate the Wind Barrier through the enhancement icon. When they are attacked 1 Wind Mark will be applied to the attacking enemy and Lavitz/Albert will heal 5 MP.
+Lavitz and Albert can apply Wind Marks to enemies using Dragoon Magic attacks. When allies hit an enemy with a Wind Mark it's current amount of Turn Value will be reduced by a fixed amount. You can see how many Wind Marks an enemy has when the target arrow is selecting a single target on the monster and you can see on Lavitz/Albert's character portrait how many are left. Lavitz and Albert can activate the Wind Barrier through the enhancement icon. When they are attacked 1 Wind Mark will be applied to the attacking enemy and Lavitz/Albert will heal 5 MP. 
 
 ## Shana - Elemental Arrows
 Elemental Arrows are scattered throughout the land of Endiness. These can not be equipped but can be used through the enhancement icon. Shana/Miranda will gain special effects depending on what type of arrows were used on the 3rd and 6th arrow. When an Elemental Arrow is used it will be represented below the Battle UI as an Elemental Icon. Once the 6th arrow is used Shana will not be able to gain any more effects until the cooldown period is finished. To summarize there is the following effects.
